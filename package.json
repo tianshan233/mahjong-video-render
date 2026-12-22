@@ -1,0 +1,26 @@
+{
+  "name": "mahjong-copilot-ng-birth-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MahjongCopilot-NG 宏大叙事 3D 宣传片《一个麻将模型的诞生》（Claude Opus 5.5 主创 × Remotion + Three.js + GLSL）",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render:1080p60": "remotion render src/index.ts BirthOfMahjongAI out/BirthOfMahjongAI_1080p60.mp4 --codec=h264 --video-bitrate=18M --pixel-format=yuv420p --audio-bitrate=320k --hardware-acceleration=if-possible --gl=angle --overwrite"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "4.0.242",
+    "@remotion/media-utils": "4.0.242",
+    "@remotion/three": "4.0.242",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.242",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/three": "0.169.0",
+    "typescript": "5.6.3"
+  }
+}

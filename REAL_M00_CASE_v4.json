@@ -1,0 +1,1048 @@
+{
+  "description": "由碳基米使用本机 MahjongCopilot-NG/models/ 下真实 FP16 ONNX (m00_S1/S2/S3_fp16.onnx + akasha_v3_belief_net_fp16.onnx) 与 libriichi 4P 原生编码器实跑生成的黄金对局切片（136 牌严格守恒，零编造）。把原手牌中的 234m 替换为不与 5m 相连的 789m，封死打 2m 同样听 2-5s 的牌理捷径，使全场仅剩『打 東 现物拆雀头弃和』与『打 5m / 追立直 2-5s 两面听牌进攻』唯一正面双雄对决。",
+  "scenario": {
+    "round": "南三局 0 本场（供托 1000 点，对家庄家立直后）",
+    "bakaze": "S",
+    "kyoku": 3,
+    "honba": 0,
+    "oya_seat": 2,
+    "hero_seat": 0,
+    "dora_marker": "9p",
+    "dora": "1p",
+    "scores_before_riichi_stick": [
+      33000,
+      22000,
+      26000,
+      19000
+    ],
+    "hero_hand_14": [
+      "5m",
+      "7m",
+      "8m",
+      "9m",
+      "6p",
+      "7p",
+      "8p",
+      "3s",
+      "4s",
+      "6s",
+      "7s",
+      "8s",
+      "E",
+      "E"
+    ],
+    "toimen_riichi_turn": 11,
+    "toimen_genbutsu_in_hero_hand": [
+      "E"
+    ],
+    "visible_tiles_count": 57,
+    "invisible_grey_tiles_count": 79,
+    "total_tiles": 136
+  },
+  "action_labels_46": [
+    "1m",
+    "2m",
+    "3m",
+    "4m",
+    "5m",
+    "6m",
+    "7m",
+    "8m",
+    "9m",
+    "1p",
+    "2p",
+    "3p",
+    "4p",
+    "5p",
+    "6p",
+    "7p",
+    "8p",
+    "9p",
+    "1s",
+    "2s",
+    "3s",
+    "4s",
+    "5s",
+    "6s",
+    "7s",
+    "8s",
+    "9s",
+    "E",
+    "S",
+    "W",
+    "N",
+    "P",
+    "F",
+    "C",
+    "5mr",
+    "5pr",
+    "5sr",
+    "reach",
+    "chi_low",
+    "chi_mid",
+    "chi_high",
+    "pon",
+    "kan_select",
+    "hora",
+    "ryukyoku",
+    "none"
+  ],
+  "top_legal_actions_ranked": [
+    {
+      "rank": 1,
+      "action": "E",
+      "idx": 27,
+      "q_m00": -0.270653,
+      "q_s1": -0.29577,
+      "q_s2": -0.246181,
+      "q_s3": -0.270009,
+      "note": "全场第 1：拆唯一雀头现物弃和"
+    },
+    {
+      "rank": 2,
+      "action": "5m",
+      "idx": 4,
+      "q_m00": -0.431879,
+      "q_s1": -0.491868,
+      "q_s2": -0.377992,
+      "q_s3": -0.425778,
+      "note": "全场第 2：打 5m 默听平和两面 2-5s"
+    },
+    {
+      "rank": 3,
+      "action": "reach",
+      "idx": 37,
+      "q_m00": -0.713927,
+      "q_s1": -0.756862,
+      "q_s2": -0.678879,
+      "q_s3": -0.70604,
+      "note": "全场第 3：打 5m 追立直平和两面反击"
+    },
+    {
+      "rank": 4,
+      "action": "6p",
+      "idx": 14,
+      "q_m00": -1.318554,
+      "q_s1": -1.339126,
+      "q_s2": -1.282716,
+      "q_s3": -1.333819,
+      "note": "拆顺子生张"
+    },
+    {
+      "rank": 5,
+      "action": "9m",
+      "idx": 8,
+      "q_m00": -1.599858,
+      "q_s1": -1.64446,
+      "q_s2": -1.562802,
+      "q_s3": -1.592312,
+      "note": "拆顺子端牌"
+    }
+  ],
+  "belief_net_exact_output": {
+    "toimen_tenpai_prob": 1.0,
+    "toimen_furiten_prob": 0.0112,
+    "toimen_wait_prob_5m": 0.1604,
+    "hero_joint_risk_5m": 0.1606,
+    "toimen_wait_prob_E": 8.3e-05,
+    "hero_joint_risk_E": 9e-05,
+    "toimen_top5_waits": [
+      {
+        "tile": "5m",
+        "prob": 0.1604
+      },
+      {
+        "tile": "5s",
+        "prob": 0.1469
+      },
+      {
+        "tile": "6m",
+        "prob": 0.1409
+      },
+      {
+        "tile": "3s",
+        "prob": 0.1133
+      },
+      {
+        "tile": "7s",
+        "prob": 0.113
+      }
+    ]
+  },
+  "mask_46": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "q_s1_46": [
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -0.491889,
+    -10000.0,
+    -2.055955,
+    -1.867263,
+    -1.644459,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -1.339069,
+    -1.714548,
+    -1.847325,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -1.910667,
+    -1.943194,
+    -10000.0,
+    -2.0905,
+    -2.031236,
+    -1.752756,
+    -10000.0,
+    -0.295815,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -0.756878,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0
+  ],
+  "q_s2_46": [
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -0.377954,
+    -10000.0,
+    -1.969991,
+    -1.760345,
+    -1.562814,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -1.282744,
+    -1.641397,
+    -1.735722,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -1.84264,
+    -1.86177,
+    -10000.0,
+    -2.012309,
+    -1.953362,
+    -1.659238,
+    -10000.0,
+    -0.24618,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -0.678874,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0
+  ],
+  "q_s3_46": [
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -0.425795,
+    -10000.0,
+    -1.987876,
+    -1.788231,
+    -1.592301,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -1.333848,
+    -1.674139,
+    -1.789963,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -1.852262,
+    -1.87346,
+    -10000.0,
+    -2.043301,
+    -1.953617,
+    -1.686826,
+    -10000.0,
+    -0.269965,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -0.70603,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0
+  ],
+  "q_m00_46": [
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -0.431879,
+    -10000.0,
+    -2.004607,
+    -1.805279,
+    -1.599858,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -1.318554,
+    -1.676695,
+    -1.791003,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -1.868523,
+    -1.892808,
+    -10000.0,
+    -2.048703,
+    -1.979405,
+    -1.699607,
+    -10000.0,
+    -0.270653,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -0.713927,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0,
+    -10000.0
+  ],
+  "toimen_waits_34": [
+    0.009088,
+    0.109256,
+    0.101006,
+    0.08505,
+    0.160405,
+    0.140897,
+    0.103319,
+    0.107138,
+    0.078909,
+    0.000251,
+    0.000635,
+    0.003342,
+    0.000517,
+    0.093708,
+    0.052708,
+    0.055344,
+    0.076417,
+    0.001847,
+    0.002143,
+    0.058537,
+    0.113322,
+    0.09498,
+    0.146924,
+    0.108656,
+    0.113038,
+    0.084451,
+    0.00618,
+    8.3e-05,
+    1e-06,
+    8.9e-05,
+    0.001838,
+    0.001615,
+    0.001713,
+    0.002394
+  ],
+  "joint_risk_34": [
+    0.009132,
+    0.109341,
+    0.101089,
+    0.085144,
+    0.160582,
+    0.141039,
+    0.103523,
+    0.107309,
+    0.078991,
+    0.000254,
+    0.000638,
+    0.00335,
+    0.000528,
+    0.093722,
+    0.052751,
+    0.055389,
+    0.076486,
+    0.00189,
+    0.002184,
+    0.058561,
+    0.113492,
+    0.095299,
+    0.147095,
+    0.108949,
+    0.113346,
+    0.084552,
+    0.006218,
+    9e-05,
+    1e-06,
+    8.9e-05,
+    0.001841,
+    0.001622,
+    0.001715,
+    0.002399
+  ],
+  "mjai_events": [
+    {
+      "type": "start_game",
+      "id": 0,
+      "names": [
+        "Hero",
+        "Shimo",
+        "Toimen",
+        "Kami"
+      ]
+    },
+    {
+      "type": "start_kyoku",
+      "bakaze": "S",
+      "dora_marker": "9p",
+      "kyoku": 3,
+      "honba": 0,
+      "kyotaku": 0,
+      "oya": 2,
+      "scores": [
+        33000,
+        22000,
+        26000,
+        19000
+      ],
+      "tehais": [
+        [
+          "7m",
+          "8m",
+          "9m",
+          "6p",
+          "7p",
+          "8p",
+          "3s",
+          "4s",
+          "6s",
+          "7s",
+          "8s",
+          "E",
+          "E"
+        ],
+        [
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?"
+        ],
+        [
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?"
+        ],
+        [
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?"
+        ]
+      ]
+    },
+    {
+      "type": "tsumo",
+      "actor": 2,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 2,
+      "pai": "S",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 3,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 3,
+      "pai": "W",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 0,
+      "pai": "N"
+    },
+    {
+      "type": "dahai",
+      "actor": 0,
+      "pai": "N",
+      "tsumogiri": true
+    },
+    {
+      "type": "tsumo",
+      "actor": 1,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 1,
+      "pai": "P",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 2,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 2,
+      "pai": "E",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 3,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 3,
+      "pai": "F",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 0,
+      "pai": "C"
+    },
+    {
+      "type": "dahai",
+      "actor": 0,
+      "pai": "C",
+      "tsumogiri": true
+    },
+    {
+      "type": "tsumo",
+      "actor": 1,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 1,
+      "pai": "S",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 2,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 2,
+      "pai": "1p",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 3,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 3,
+      "pai": "9s",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 0,
+      "pai": "1s"
+    },
+    {
+      "type": "dahai",
+      "actor": 0,
+      "pai": "1s",
+      "tsumogiri": true
+    },
+    {
+      "type": "tsumo",
+      "actor": 1,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 1,
+      "pai": "W",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 2,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 2,
+      "pai": "9p",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 3,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 3,
+      "pai": "1p",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 0,
+      "pai": "9s"
+    },
+    {
+      "type": "dahai",
+      "actor": 0,
+      "pai": "9s",
+      "tsumogiri": true
+    },
+    {
+      "type": "tsumo",
+      "actor": 1,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 1,
+      "pai": "N",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 2,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 2,
+      "pai": "1s",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 3,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 3,
+      "pai": "2p",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 0,
+      "pai": "P"
+    },
+    {
+      "type": "dahai",
+      "actor": 0,
+      "pai": "P",
+      "tsumogiri": true
+    },
+    {
+      "type": "tsumo",
+      "actor": 1,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 1,
+      "pai": "1s",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 2,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 2,
+      "pai": "9s",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 3,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 3,
+      "pai": "3p",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 0,
+      "pai": "F"
+    },
+    {
+      "type": "dahai",
+      "actor": 0,
+      "pai": "F",
+      "tsumogiri": true
+    },
+    {
+      "type": "tsumo",
+      "actor": 1,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 1,
+      "pai": "1m",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 2,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 2,
+      "pai": "2p",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 3,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 3,
+      "pai": "4p",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 0,
+      "pai": "C"
+    },
+    {
+      "type": "dahai",
+      "actor": 0,
+      "pai": "C",
+      "tsumogiri": true
+    },
+    {
+      "type": "tsumo",
+      "actor": 1,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 1,
+      "pai": "2p",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 2,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 2,
+      "pai": "3p",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 3,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 3,
+      "pai": "1m",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 0,
+      "pai": "1p"
+    },
+    {
+      "type": "dahai",
+      "actor": 0,
+      "pai": "1p",
+      "tsumogiri": true
+    },
+    {
+      "type": "tsumo",
+      "actor": 1,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 1,
+      "pai": "9p",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 2,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 2,
+      "pai": "1m",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 3,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 3,
+      "pai": "5p",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 0,
+      "pai": "9p"
+    },
+    {
+      "type": "dahai",
+      "actor": 0,
+      "pai": "9p",
+      "tsumogiri": true
+    },
+    {
+      "type": "tsumo",
+      "actor": 1,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 1,
+      "pai": "3p",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 2,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 2,
+      "pai": "W",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 3,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 3,
+      "pai": "2s",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 0,
+      "pai": "4p"
+    },
+    {
+      "type": "dahai",
+      "actor": 0,
+      "pai": "4p",
+      "tsumogiri": true
+    },
+    {
+      "type": "tsumo",
+      "actor": 1,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 1,
+      "pai": "1s",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 2,
+      "pai": "?"
+    },
+    {
+      "type": "reach",
+      "actor": 2
+    },
+    {
+      "type": "dahai",
+      "actor": 2,
+      "pai": "4p",
+      "tsumogiri": false
+    },
+    {
+      "type": "reach_accepted",
+      "actor": 2
+    },
+    {
+      "type": "tsumo",
+      "actor": 3,
+      "pai": "?"
+    },
+    {
+      "type": "dahai",
+      "actor": 3,
+      "pai": "S",
+      "tsumogiri": false
+    },
+    {
+      "type": "tsumo",
+      "actor": 0,
+      "pai": "5m"
+    }
+  ]
+}
