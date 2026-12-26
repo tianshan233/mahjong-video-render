@@ -2,6 +2,7 @@
   "name": "mahjong-copilot-ng-birth-video",
   "version": "1.0.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "description": "MahjongCopilot-NG 宏大叙事 3D 宣传片《一个麻将模型的诞生》（Claude Opus 5.5 主创 × Remotion + Three.js + GLSL）",
   "scripts": {
     "studio": "remotion studio src/index.ts",
